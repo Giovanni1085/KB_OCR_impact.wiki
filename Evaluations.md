@@ -89,21 +89,21 @@ public static class StringDistance
 ```
 
 ### Dictionary lookup
-The dictionary lookup was performed with two lexicons. </br>
-The first was a modern lexicon of the Dutch language, provided by OpenTaal. For this lookup, the ['wordlist.txt' ](https://github.com/OpenTaal/opentaal-wordlist) was used.
-The second lexicon was from the Instituut van de Nederlandse taal and is called the [INT historical wordlist](https://ivdnt.org/taalmaterialen/102-taalmaterialen/2126-tstc-int-historische-woordenlijst-j). Quote from the INT website: "_Two lists, each consisting of approx. 500,000 historical word forms, to be used for OCR and OCR post-correction, for the period of 1550 – 1970, approximately._" 
-Both list were used. 
+The dictionary lookup was performed with two lexicons.  
+The first was a modern lexicon of the Dutch language, provided by OpenTaal. For this lookup, the ['wordlist.txt' ](https://github.com/OpenTaal/opentaal-wordlist) was used.  
+The second lexicon was from the Instituut van de Nederlandse taal and is called the [INT historical wordlist](https://ivdnt.org/taalmaterialen/102-taalmaterialen/2126-tstc-int-historische-woordenlijst-j).   Quote from the INT website: "_Two lists, each consisting of approx. 500,000 historical word forms, to be used for OCR and OCR post-correction, for the period of 1550 – 1970, approximately._"   
+Both list from the INT were used. 
 
 
 The following step were performed to calculate the percentage of the dictionary lookup: 
 
-* The text was stripped from punctuation marks
-* The text and wordlists were set to lowercase
-* The text was lemmatized with the lemmatize option from the [Spacy Python package](https://spacy.io/usage/spacy-101)
-* The text was transformed into a set 
-* The set was compared with the wordlist
-* The whole numbers 0 till 1000000 were marked as correct
-* The percantage was calculated by dividing the total of matched words through the total set of words from the text.
+* The text was stripped from punctuation marks;
+* The text and word lists were set to lowercase;
+* The text was lemmatized with the lemmatize option from the [Spacy Python package](https://spacy.io/usage/spacy-101);
+* The text was transformed into a set;
+* The set was compared with the word lists;
+* The whole numbers 0 till 1000000 were marked as correct;
+* The percentage was calculated by dividing the total of matched words through the total set of words from the text.
 
 
 
