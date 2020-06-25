@@ -1,6 +1,6 @@
 # Brief documentation on datasets
 
-### Meertsens old newspapers
+### Meertsens 17th century newspapers
 * Content: 6.425 news articles from 1618 till 17??
 * Dataframe on this github page
 * Gist of it: it contains OCRed texts and ground truth
