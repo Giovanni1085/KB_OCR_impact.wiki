@@ -3,30 +3,37 @@ For the evaluation of the data frames, the following were used:
 ### CER and WER
 To calculate the CER, WER and WER(order independent) the [ocrevalUAtion tool](https://github.com/impactcentre/ocrevalUAtion) from the Impact Centre was used.
 
-###Jaccard coefficient
+### Jaccard coefficient
 The following function was used to calculate the jaccard coefficient:
-`def get_jaccard_sim(gt, ocr):
-    gt = set(gt.split())
-    ocr = set(ocr.split())
-    union = len(gt.union(ocr))
-    intersection = len(gt.intersection(ocr))
-    word_error_rate = intersection / union
-    return word_error_rate`
 
-##Levenshtein distance
+```
+def get_jaccard_sim(gt, ocr):
+   gt = set(gt.split())  
+   ocr = set(ocr.split())  
+   union = len(gt.union(ocr))
+   intersection = len(gt.intersection(ocr))  
+   word_error_rate = intersection / union  
+   return word_error_rate
+``` 
+
+### Levenshtein distance
 This calculation gave some troubles. 
 
 For the Meertens set, I used the [Jellyfish package](https://pypi.org/project/jellyfish/) from Python. 
 Then I calculated the normalized Levenshtein distance with the following code:
-`def normalized_levenshtein(str1, str2):
+
+```
+def normalized_levenshtein(str1, str2):
     dist = jellyfish.levenshtein_distance(str1, str2)
     maxstr = max(len(str1),len(str2))
     output = dist / maxstr
-    return output`
+    return output
+```
 
 Since the jellyfish packages was really slow for the Impact set, I implemented the same algorithm in c# sharp and calculated the distance with the c# function, which performed around 50 times faster. The normalization was done in Python as described above. 
 The function:
-`using System;
+```
+using System;
 using System.IO;
 
 public static class StringDistance
@@ -78,9 +85,10 @@ public static class StringDistance
         // Step 7
         return d[n, m];
     }
-}`
+}
+```
 
-###Dictionary lookup
+### Dictionary lookup
 
 The following step were performed to calculate the percentage of the dictionary lookup: 
 
