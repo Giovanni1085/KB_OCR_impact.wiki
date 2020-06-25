@@ -1,5 +1,10 @@
 # Brief documentation on datasets
 
+### Meertsens old newspapers
+* Content: 6.425 news articles from 1618 till 17??
+* Dataframe on this github page
+* Gist of it: it contains OCRed texts and ground truth
+
 ## DBNL OCR
 * Contents: 220 books.
 * URL: https://lab.kb.nl/dataset/dbnl-ocr-data-set.
