@@ -1,9 +1,9 @@
 For the evaluation of the data frames, the following were used:
 
-**CER and WER**
+### CER and WER
 To calculate the CER, WER and WER(order independent) the [ocrevalUAtion tool](https://github.com/impactcentre/ocrevalUAtion) from the Impact Centre was used.
 
-**Jaccard coefficient**
+###Jaccard coefficient
 The following function was used to calculate the jaccard coefficient:
 `def get_jaccard_sim(gt, ocr):
     gt = set(gt.split())
@@ -13,7 +13,7 @@ The following function was used to calculate the jaccard coefficient:
     word_error_rate = intersection / union
     return word_error_rate`
 
-**Levenshtein distance**
+##Levenshtein distance
 This calculation gave some troubles. 
 
 For the Meertens set, I used the [Jellyfish package](https://pypi.org/project/jellyfish/) from Python. 
@@ -80,7 +80,7 @@ public static class StringDistance
     }
 }`
 
-**Dictionary lookup**
+###Dictionary lookup
 
 The following step were performed to calculate the percentage of the dictionary lookup: 
 
