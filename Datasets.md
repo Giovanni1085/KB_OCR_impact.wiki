@@ -1,6 +1,7 @@
 # Brief documentation on datasets
+Please see the URLs below or ask the KB to get access to the datasets.
 
-### Meertsens 17th century newspapers
+## Meertsens 17th century newspapers
 * Content: 6.425 news articles from the 17th century.
 * URL: None, articles are added to https://www.delpher.nl/nl/kranten. News item: https://www.meertens.knaw.nl/cms/nl/nieuws-agenda/nieuws-overzicht/278-2020/146210-crowdsourcing-maakt-zeventiende-eeuwse-kranten-op-delpher-beter-doorzoekbaar
 * Gist of it: it contains OCRed texts and ground truth (both as plain text)
@@ -26,7 +27,6 @@
 * Gist of it: it contains `tiff` images and ground truth in `XML Page` format.
 
 ## IMPACT Surf 
-For a lack of a better name..
 
 * Contents: 2k pages from newspapers.
 * URL: None (in Surf), but used here https://lab.kb.nl/about-us/blog/%E2%80%8Bnewspaper-ocr-quality-–-what-do-we-have-and-how-can-we-improve-it
