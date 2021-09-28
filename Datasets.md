@@ -2,7 +2,7 @@
 Please see the URLs below or ask the KB to get access to the datasets.
 
 ## Meertsens 17th century newspapers
-* Content: 6.425 news articles from the 17th century.
+* Content: 6.425 newspapers from the 17th century.
 * URL: None, articles are added to https://www.delpher.nl/nl/kranten. News item: https://www.meertens.knaw.nl/cms/nl/nieuws-agenda/nieuws-overzicht/278-2020/146210-crowdsourcing-maakt-zeventiende-eeuwse-kranten-op-delpher-beter-doorzoekbaar
 * Gist of it: it contains OCRed texts and ground truth (both as plain text)
 
